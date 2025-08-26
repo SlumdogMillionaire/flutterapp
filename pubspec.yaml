@@ -1,0 +1,31 @@
+name: chatbot_app
+description: A Flutter app that interacts with your FastAPI chatbot.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.5
+  flutter_dotenv: ^5.1.0
+  provider: ^6.1.1
+
+  # Firebase Core (required for all Firebase services)
+  firebase_core: ^3.8.0
+
+  # Firebase Authentication
+  firebase_auth: ^5.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/mindsprint_logo.png
+    - assets/new_logo.png
